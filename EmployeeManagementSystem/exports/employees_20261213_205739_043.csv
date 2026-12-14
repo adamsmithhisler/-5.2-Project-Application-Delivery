@@ -1,0 +1,6 @@
+﻿"EmployeeId","EmployeeType","FullName","Department","HireDate","Phone","Email","JobTitle","OfficeLocation","AnnualSalary","WorkShift","ProductionArea","HourlyRate","StaffingAgency","ContractStart","ContractEnd"
+"1001","Administrative","Sarah Miller","Production Planning","2020-04-14","402-555-0101","sarah@example.com","Production Planner","Office A-201","73500","","","","","",""
+"1002","Shop Floor","James Wilson","Fabrication","2022-07-19","402-555-0102","james@example.com","","","","First Shift","Laser Cutting","28.50","","",""
+"1003","Temporary","Michael Davis","Assembly","2026-10-01","402-555-0103","michael@example.com","","","","","","","Premier Staffing","2026-10-01","2027-01-31"
+"1004","Shop Floor","ADAM","BOB","2026-02-14","0000000001","name.address@email.com","","","","3","8","37.00","","",""
+"1005","Temporary","Bob","2","2011-03-02","0023139887","name@email.com","","","","","","","AMStaffing","2011-03-21","2015-12-30"
